@@ -19,8 +19,8 @@ This scene has already been bitten by exactly that. The PV (solar cell)
 material was authored with a procedural Brick Texture driven by Generated
 texture coordinates. In Blender it read as a cell grid; through the exporter it
 collapsed to a single solid colour. The fix was to bake it to an image texture
-sampled by a real UV map — `Tex_PVCell_BaseColor` and `Tex_PVCell_Normal`, both
-packed into the .blend. This script exists so that fix cannot be quietly undone.
+sampled by a real UV map — now `Tex_PVPanel_BaseColor`, `Tex_PVPanel_ORM` and
+`Tex_PVPanel_Normal`, all packed into the .blend. This script exists so that fix cannot be quietly undone.
 
 WHAT IT FLAGS
 -------------

@@ -87,7 +87,7 @@ value — the material still looks perfect in Blender and is wrong in the browse
   must export. Bake to an image sampled by a real UV map instead.
 - **Do not regress the PV material.** `Mat_PV_Cell` once used a procedural Brick
   Texture with Generated coordinates and exported as a solid colour. It now uses
-  UV + `Tex_PVCell_BaseColor` / `Tex_PVCell_Normal`. Keep that approach.
+  UV + `Tex_PVPanel_BaseColor` / `Tex_PVPanel_ORM` / `Tex_PVPanel_Normal`. Keep that approach.
 - Do not downsample or lossily compress the vending products' textures. They are
   viewed close up; earlier low-resolution sources were a visible defect.
 
