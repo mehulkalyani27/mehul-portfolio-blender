@@ -9,6 +9,9 @@
 *.blend[0-9]
 *.blend@
 
+# Intermediate copies the migration scripts write for inspection.
+*.tmp.blend
+
 # Crash recovery / autosave
 *.blend.autosave
 quit.blend

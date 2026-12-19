@@ -187,9 +187,10 @@ window-display props (wall clock, perfume, watch, handbag, flower vase, Stanley
 tumbler, toy robot, lamp). Nothing else from the wider working directory was
 copied in; see **Dependencies deliberately excluded** below.
 
-`assets/textures/` holds the scene's three textures — `led_dot_matrix.png`
-(LED board) and `Tex_PVCell_BaseColor.png` / `Tex_PVCell_Normal.png` (solar
-cells). They are **both packed in the .blend and present as files**. The .blend
+`assets/textures/` holds the scene's four textures — `led_dot_matrix.png`
+(LED board) and `Tex_PVPanel_BaseColor.png` / `Tex_PVPanel_ORM.png` /
+`Tex_PVPanel_Normal.png` (solar panels; regenerate with
+`scripts/materials/build_pv_cell_texture.py`). They are **both packed in the .blend and present as files**. The .blend
 therefore opens standalone, while the files remain reviewable and editable, and
 each image datablock points at a `//`-relative path inside this repository
 rather than an absolute path on one machine.
