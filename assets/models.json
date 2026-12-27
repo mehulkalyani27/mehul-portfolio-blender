@@ -1,0 +1,907 @@
+{
+  "about": "Credits and facts for everything made by others, one entry per model. The website's build reads it: moving_parts and limits steer the export, and attribution becomes the site's credits. Positions, rotations and scales live only in blend/storefront.blend, on the Product_<slug> objects. Publish nothing whose status is \"unknown\" or \"not allowed in public\".",
+  "checked_on": "2026-12-27",
+  "how_checked": "Titles, authors, links and licences of the models were compared with each Sketchfab page. \"changes\" was measured against the original download. CC BY 4.0 asks for the title, the author, both links and a note that the model was changed.",
+  "models": [
+    {
+      "slug": "globe",
+      "name": "Globe",
+      "source_file": "assets/models/globe.glb",
+      "slots": [
+        "Shop_Slot_1"
+      ],
+      "site_id": "window-04",
+      "real_size_m": [
+        0.3032,
+        0.2878,
+        0.38
+      ],
+      "moving_parts": [],
+      "glow_materials": [],
+      "limits": {
+        "texture_px": 512,
+        "triangles": 20000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "Globe",
+        "author": "Glowbox 3D",
+        "author_url": "https://sketchfab.com/glowbox3d",
+        "source": "https://sketchfab.com/3d-models/globe-59af1994b3224c0893729fec19eb4438",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size"
+      ],
+      "note": "The download names an older profile address (ra3id); the current one from the model page is used here."
+    },
+    {
+      "slug": "handbag",
+      "name": "Handbag",
+      "source_file": "assets/models/handbag.glb",
+      "slots": [
+        "Shop_Slot_2"
+      ],
+      "site_id": "window-03",
+      "real_size_m": [
+        0.28,
+        0.084,
+        0.3848
+      ],
+      "moving_parts": [],
+      "glow_materials": [],
+      "limits": {
+        "texture_px": 512,
+        "triangles": 20000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "women black leather handbag standoil",
+        "author": "innsvx",
+        "author_url": "https://sketchfab.com/innsvx",
+        "source": "https://sketchfab.com/3d-models/women-black-leather-handbag-standoil-f2b37b2023434c9ba1ff1bb95bd1fd4d",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size",
+        "still parts joined",
+        "surfaces stored inside out turned round"
+      ]
+    },
+    {
+      "slug": "stanley",
+      "name": "Stanley mug",
+      "source_file": "assets/models/stanley.glb",
+      "slots": [
+        "Shop_Slot_3"
+      ],
+      "site_id": "window-05",
+      "real_size_m": [
+        0.15,
+        0.1018,
+        0.312
+      ],
+      "moving_parts": [
+        "stanley_Lid"
+      ],
+      "glow_materials": [],
+      "limits": {
+        "texture_px": 512,
+        "triangles": 20000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "Stanley Mug",
+        "author": "Lime Zigubre",
+        "author_url": "https://sketchfab.com/LimeZigubre",
+        "source": "https://sketchfab.com/3d-models/stanley-mug-54bd8c61fadc44919e9b9da949295d3f",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size",
+        "still parts joined",
+        "moving parts separated, each with its own pivot",
+        "surfaces stored inside out turned round",
+        "glass refraction replaced by plain see-through material"
+      ],
+      "note": "The download names another account (EmilGiguere); the model page names Lime Zigubre, which is used here."
+    },
+    {
+      "slug": "lego-car",
+      "name": "Lego DeLorean",
+      "source_file": "assets/models/lego-car.glb",
+      "slots": [
+        "Shop_Slot_4"
+      ],
+      "site_id": "window-06",
+      "real_size_m": [
+        0.0748,
+        0.1662,
+        0.0559
+      ],
+      "moving_parts": [],
+      "glow_materials": [],
+      "limits": {
+        "texture_px": 512,
+        "triangles": 20000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "Delorean Lego",
+        "author": "Roberto Domínguez",
+        "author_url": "https://sketchfab.com/vmmaniac",
+        "source": "https://sketchfab.com/3d-models/delorean-lego-df4c2ac3d3064bc1927ddc5d79c08fca",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size",
+        "geometry lightened from about 175,000 to 95,000 triangles",
+        "still parts joined",
+        "surfaces stored inside out turned round"
+      ],
+      "note": "The original download is not in the project. This file was recovered from the website repository (commit 46a6790), where loose pieces were already removed and the textures compressed."
+    },
+    {
+      "slug": "wall-clock",
+      "name": "Wall clock",
+      "source_file": "assets/models/wall-clock.glb",
+      "slots": [
+        "Shop_Slot_5"
+      ],
+      "site_id": "window-00",
+      "real_size_m": [
+        0.35,
+        0.038,
+        0.35
+      ],
+      "moving_parts": [
+        "wall-clock_Hand_Hour_Pivot",
+        "wall-clock_Hand_Minute_Pivot",
+        "wall-clock_Hand_Second_Pivot"
+      ],
+      "glow_materials": [],
+      "limits": {
+        "texture_px": 512,
+        "triangles": 20000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "Math Clock Realtime Animation | wall clock",
+        "author": "BlackCube",
+        "author_url": "https://sketchfab.com/blackcube4",
+        "source": "https://sketchfab.com/3d-models/math-clock-realtime-animation-wall-clock-143e8602ebc84f88b08f63f6b1fb4cf6",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size",
+        "still parts joined",
+        "moving parts separated, each with its own pivot",
+        "surfaces stored inside out turned round",
+        "glass refraction replaced by plain see-through material",
+        "animation kept in a muted track"
+      ],
+      "note": "The hands rest at ten past ten."
+    },
+    {
+      "slug": "perfume",
+      "name": "Perfume",
+      "source_file": "assets/models/perfume.glb",
+      "slots": [
+        "Shop_Slot_6"
+      ],
+      "site_id": "window-01",
+      "real_size_m": [
+        0.0676,
+        0.0676,
+        0.12
+      ],
+      "moving_parts": [],
+      "glow_materials": [],
+      "limits": {
+        "texture_px": 512,
+        "triangles": 20000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "Perfume",
+        "author": "VERST",
+        "author_url": "https://sketchfab.com/VERST",
+        "source": "https://sketchfab.com/3d-models/perfume-f8d05ab94b2c449fa7622b6d365644d1",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size",
+        "geometry lightened from about 107,000 to 58,000 triangles",
+        "textures reduced from 2048 to 1024 px",
+        "still parts joined",
+        "unused glow textures removed"
+      ]
+    },
+    {
+      "slug": "hand-watch",
+      "name": "Watch",
+      "source_file": "assets/models/hand-watch.glb",
+      "slots": [
+        "Shop_Slot_7"
+      ],
+      "site_id": "window-02",
+      "real_size_m": [
+        0.0442,
+        0.0688,
+        0.0734
+      ],
+      "moving_parts": [
+        "hand-watch_Hand_Hour",
+        "hand-watch_Hand_Minute",
+        "hand-watch_Hand_Second"
+      ],
+      "glow_materials": [],
+      "limits": {
+        "texture_px": 512,
+        "triangles": 20000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "Hand Watch",
+        "author": "Annelida",
+        "author_url": "https://sketchfab.com/Annelida",
+        "source": "https://sketchfab.com/3d-models/hand-watch-455b7e1f930b4e279a5c8c2c8decdd99",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size",
+        "geometry lightened from about 176,000 to 63,000 triangles",
+        "textures reduced from 2048 to 1024 px",
+        "still parts joined",
+        "moving parts separated, each with its own pivot",
+        "glass refraction replaced by plain see-through material"
+      ]
+    },
+    {
+      "slug": "lamp",
+      "name": "Table lamp",
+      "source_file": "assets/models/lamp.glb",
+      "slots": [
+        "Shop_Slot_8"
+      ],
+      "site_id": "window-07",
+      "real_size_m": [
+        0.2518,
+        0.2518,
+        0.55
+      ],
+      "moving_parts": [],
+      "glow_materials": [
+        "lamp_blinn9"
+      ],
+      "limits": {
+        "texture_px": 512,
+        "triangles": 20000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "Table Lamp ( FREE )",
+        "author": "rajatnidaria",
+        "author_url": "https://sketchfab.com/rajatnidaria",
+        "source": "https://sketchfab.com/3d-models/table-lamp-free-b0b170038cb24c94a443fbbb9205209e",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size",
+        "still parts joined",
+        "glow switched off, its colour and strength kept",
+        "one-colour textures replaced by plain colours"
+      ]
+    },
+    {
+      "slug": "drone",
+      "name": "Camera drone",
+      "source_file": "assets/models/drone.glb",
+      "slots": [
+        "VM_Slot_1"
+      ],
+      "site_id": "vending-01",
+      "real_size_m": [
+        0.2912,
+        0.2788,
+        0.0847
+      ],
+      "moving_parts": [
+        "drone_Propeller_LB",
+        "drone_Propeller_LF",
+        "drone_Propeller_RB",
+        "drone_Propeller_RF"
+      ],
+      "glow_materials": [],
+      "limits": {
+        "texture_px": 1024,
+        "texture_px_phone": 512,
+        "triangles": 25000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "DJI 3 mini Pro",
+        "author": "wishmaster88",
+        "author_url": "https://sketchfab.com/wishmaster88",
+        "source": "https://sketchfab.com/3d-models/dji-3-mini-pro-a67e84ebcec145818e122cdf40705fb0",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size",
+        "geometry lightened from about 194,000 to 136,000 triangles",
+        "still parts joined",
+        "moving parts separated, each with its own pivot",
+        "surfaces stored inside out turned round",
+        "turned straight by 38.356 degrees"
+      ]
+    },
+    {
+      "slug": "airpods-pro",
+      "name": "AirPods Pro",
+      "source_file": "assets/models/airpods-pro.glb",
+      "slots": [
+        "VM_Slot_2"
+      ],
+      "site_id": "vending-02",
+      "real_size_m": [
+        0.0606,
+        0.0214,
+        0.0473
+      ],
+      "moving_parts": [
+        "airpods-pro_Earbuds_Pivot",
+        "airpods-pro_Lid_Pivot"
+      ],
+      "glow_materials": [
+        "airpods-pro_Mat_4"
+      ],
+      "limits": {
+        "texture_px": 1024,
+        "texture_px_phone": 512,
+        "triangles": 25000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "AirPods Pro",
+        "author": "Jed Falcone",
+        "author_url": "https://sketchfab.com/jedlas012",
+        "source": "https://sketchfab.com/3d-models/airpods-pro-3f84ddc3d87a4ec0a5e5f379abfecd9c",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size",
+        "geometry lightened from about 161,000 to 59,000 triangles",
+        "textures reduced from 2048 to 1024 px",
+        "still parts joined",
+        "moving parts separated, each with its own pivot",
+        "glow switched off, its colour and strength kept",
+        "animation kept in a muted track"
+      ]
+    },
+    {
+      "slug": "insta360",
+      "name": "Insta360",
+      "source_file": "assets/models/insta360.glb",
+      "slots": [
+        "VM_Slot_3"
+      ],
+      "site_id": "vending-03",
+      "real_size_m": [
+        0.0458,
+        0.0318,
+        0.113
+      ],
+      "moving_parts": [],
+      "glow_materials": [],
+      "limits": {
+        "texture_px": 1024,
+        "texture_px_phone": 512,
+        "triangles": 25000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "Insta360 one x2 sports and action camera",
+        "author": "Shift4cube",
+        "author_url": "https://sketchfab.com/Shift4cube",
+        "source": "https://sketchfab.com/3d-models/insta360-one-x2-sports-and-action-camera-35103b5535ce45e4aba3188ded6d5d03",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size",
+        "textures reduced from 4096 to 1024 px",
+        "still parts joined",
+        "surfaces stored inside out turned round",
+        "solid parts no longer marked as see-through",
+        "unused glow textures removed"
+      ]
+    },
+    {
+      "slug": "rayban",
+      "name": "Ray-Ban Meta",
+      "source_file": "assets/models/rayban.glb",
+      "slots": [
+        "VM_Slot_4"
+      ],
+      "site_id": "vending-04",
+      "real_size_m": [
+        0.15,
+        0.146,
+        0.0399
+      ],
+      "moving_parts": [],
+      "glow_materials": [],
+      "limits": {
+        "texture_px": 1024,
+        "texture_px_phone": 512,
+        "triangles": 25000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "Ray-Ban Meta Smart Glasses 3D Model",
+        "author": "mminharali",
+        "author_url": "https://sketchfab.com/mminharali",
+        "source": "https://sketchfab.com/3d-models/ray-ban-meta-smart-glasses-3d-model-4da6290830774000bdab675a5663d666",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size",
+        "still parts joined",
+        "surfaces stored inside out turned round",
+        "solid parts no longer marked as see-through",
+        "glass refraction replaced by plain see-through material"
+      ]
+    },
+    {
+      "slug": "magsafe-battery",
+      "name": "MagSafe battery pack",
+      "source_file": "assets/models/magsafe-battery.glb",
+      "slots": [
+        "VM_Slot_5"
+      ],
+      "site_id": "vending-05",
+      "real_size_m": [
+        0.0642,
+        0.011,
+        0.0956
+      ],
+      "moving_parts": [],
+      "glow_materials": [
+        "magsafe-battery_charging_port"
+      ],
+      "limits": {
+        "texture_px": 1024,
+        "texture_px_phone": 512,
+        "triangles": 25000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "White Low poly Apple Magsafe battery pack",
+        "author": "andertan",
+        "author_url": "https://sketchfab.com/andertan",
+        "source": "https://sketchfab.com/3d-models/white-low-poly-apple-magsafe-battery-pack-dc39f25d0678487eac64c6b8b886dc48",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size",
+        "still parts joined",
+        "surfaces stored inside out turned round",
+        "glow switched off, its colour and strength kept"
+      ],
+      "note": "Untouched download, recovered from the website repository (commit f24944f)."
+    },
+    {
+      "slug": "apple-vision-pro",
+      "name": "Apple Vision Pro",
+      "source_file": "assets/models/apple-vision-pro.glb",
+      "slots": [
+        "VM_Slot_6"
+      ],
+      "site_id": "vending-06",
+      "real_size_m": [
+        0.1828,
+        0.2726,
+        0.0986
+      ],
+      "moving_parts": [],
+      "glow_materials": [
+        "apple-vision-pro_JkJKKnxTIntgQHC"
+      ],
+      "limits": {
+        "texture_px": 1024,
+        "texture_px_phone": 512,
+        "triangles": 25000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "Apple Vision Pro",
+        "author": "titocarmelouruguay",
+        "author_url": "https://sketchfab.com/titocarmelouruguay",
+        "source": "https://sketchfab.com/3d-models/apple-vision-pro-5c0fd2b7617248ba8cac77807e7acc20",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size",
+        "geometry lightened from about 165,000 to 110,000 triangles",
+        "still parts joined",
+        "surfaces stored inside out turned round",
+        "unused glow textures removed",
+        "glow switched off, its colour and strength kept",
+        "53 materials combined into 15; the knitted fabrics keep their own repeating textures"
+      ],
+      "note": "The website uses the shared texture set at 1024 px and the fabrics at 256 px."
+    },
+    {
+      "slug": "macbook",
+      "name": "MacBook",
+      "source_file": "assets/models/macbook.glb",
+      "slots": [
+        "Office_Slot_macbook"
+      ],
+      "site_id": null,
+      "real_size_m": [
+        0.3126,
+        0.2933,
+        0.2145
+      ],
+      "moving_parts": [
+        "macbook_Display",
+        "macbook_Lid",
+        "macbook_Screen"
+      ],
+      "glow_materials": [
+        "macbook_Apple_Logo",
+        "macbook_Glow_Screen",
+        "macbook_Keycaps"
+      ],
+      "limits": {
+        "texture_px": 512,
+        "triangles": 20000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "Macbook Pro ProledXDR 4K",
+        "author": "Adreamyouvehadbefore",
+        "author_url": "https://sketchfab.com/Adreamyouvehadbefore",
+        "source": "https://sketchfab.com/3d-models/macbook-pro-proledxdr-4k-211f1efee161405faa4dea7b992303df",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size",
+        "geometry lightened from about 162,000 to 97,000 triangles",
+        "still parts joined",
+        "moving parts separated, each with its own pivot",
+        "surfaces stored inside out turned round",
+        "glow switched off, its colour and strength kept",
+        "wallpaper removed, the screen is a bare panel"
+      ],
+      "note": "Sized as the 14-inch model to fit its stand. macbook_Lid closes about its x axis by close_deg."
+    },
+    {
+      "slug": "keyboard",
+      "name": "Keyboard",
+      "source_file": "assets/models/keyboard.glb",
+      "slots": [
+        "Office_Slot_keyboard"
+      ],
+      "site_id": null,
+      "real_size_m": [
+        0.293,
+        0.1044,
+        0.0276
+      ],
+      "moving_parts": [
+        "keyboard_Keys"
+      ],
+      "glow_materials": [
+        "keyboard_KeyCaps"
+      ],
+      "limits": {
+        "texture_px": 512,
+        "triangles": 20000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "Keyboard 2024",
+        "author": "thrd.dim",
+        "author_url": "https://sketchfab.com/thrd.dim",
+        "source": "https://sketchfab.com/3d-models/keyboard-2024-28accdcf2a584017ad55e0a289d42df4",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size",
+        "still parts joined",
+        "moving parts separated, each with its own pivot",
+        "solid parts no longer marked as see-through",
+        "glow switched off, its colour and strength kept"
+      ]
+    },
+    {
+      "slug": "mouse",
+      "name": "Mouse",
+      "source_file": "assets/models/mouse.glb",
+      "slots": [
+        "Office_Slot_mouse"
+      ],
+      "site_id": null,
+      "real_size_m": [
+        0.0752,
+        0.13,
+        0.0424
+      ],
+      "moving_parts": [
+        "mouse_Button_Left",
+        "mouse_Button_Right",
+        "mouse_Wheel"
+      ],
+      "glow_materials": [
+        "mouse_LED_MAT",
+        "mouse_Logo_MAT"
+      ],
+      "limits": {
+        "texture_px": 512,
+        "triangles": 20000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "Razer Basilisk V3",
+        "author": "thegraphicsgeek",
+        "author_url": "https://sketchfab.com/thegraphicsgeek",
+        "source": "https://sketchfab.com/3d-models/razer-basilisk-v3-02ea1e3f51e34b59ab0140fb85a6b191",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size",
+        "geometry lightened from about 136,000 to 59,000 triangles",
+        "still parts joined",
+        "moving parts separated, each with its own pivot",
+        "solid parts no longer marked as see-through",
+        "glass refraction replaced by plain see-through material",
+        "glow switched off, its colour and strength kept"
+      ],
+      "note": "The wheel turns about its own x axis; both buttons hinge at their palm end."
+    },
+    {
+      "slug": "marshall",
+      "name": "Amplifier",
+      "source_file": "assets/models/marshall.glb",
+      "slots": [
+        "Balcony_Slot_speaker"
+      ],
+      "site_id": null,
+      "real_size_m": [
+        0.39,
+        0.2164,
+        0.383
+      ],
+      "moving_parts": [
+        "marshall_Button_Power",
+        "marshall_Knobs",
+        "marshall_Leds"
+      ],
+      "glow_materials": [],
+      "limits": {
+        "texture_px": 512,
+        "triangles": 20000
+      },
+      "attribution": {
+        "status": "known",
+        "title": "Marshall Guitar Amp",
+        "author": "D3",
+        "author_url": "https://sketchfab.com/dentro",
+        "source": "https://sketchfab.com/3d-models/marshall-guitar-amp-cd52e1b5299a40968f44c209899b4597",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "changes": [
+        "resized to real size",
+        "still parts joined",
+        "moving parts separated, each with its own pivot"
+      ]
+    },
+    {
+      "slug": "fpv-drone",
+      "name": "FPV drone",
+      "source_file": null,
+      "slots": [
+        "Balcony_Slot_fpv-drone"
+      ],
+      "site_id": null,
+      "real_size_m": [
+        0.6554,
+        0.6532,
+        0.1963
+      ],
+      "moving_parts": [
+        "fpv-drone_Propeller_LB",
+        "fpv-drone_Propeller_LF",
+        "fpv-drone_Propeller_RB",
+        "fpv-drone_Propeller_RF"
+      ],
+      "glow_materials": [
+        "fpv-drone_Glow_Nav",
+        "fpv-drone_Glow_Status"
+      ],
+      "limits": {
+        "texture_px": 1024,
+        "triangles": 20000
+      },
+      "attribution": {
+        "status": "own work",
+        "title": "FPV drone",
+        "author": null,
+        "author_url": null,
+        "source": null,
+        "licence": null,
+        "licence_url": null
+      },
+      "changes": [],
+      "note": "Built in Blender for the website's navigation. Not the camera drone in the vending machine, which is 'drone'."
+    }
+  ],
+  "free_slots": [],
+  "not_used": [
+    {
+      "slug": "powerbank",
+      "source_file": "assets/models/powerbank.glb",
+      "reason": "Replaced on the website by magsafe-battery.",
+      "attribution": {
+        "status": "credit needed when published",
+        "title": "NEW AGE Wireless Powerbank",
+        "author": "The Castle Studio",
+        "author_url": "https://sketchfab.com/TheCastleStudio",
+        "source": "https://sketchfab.com/3d-models/new-age-wireless-powerbank-e14ddfaf4a9348f7bfb15f415023f9c1",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "slug": "flower-vase",
+      "source_file": "previous-revision/props/flower-vase.glb",
+      "reason": "Stood in the shop window of the previous website.",
+      "attribution": {
+        "status": "credit needed when published",
+        "title": "Flower vase",
+        "author": "samene",
+        "author_url": "https://sketchfab.com/samene",
+        "source": "https://sketchfab.com/3d-models/flower-vase-69643553cb794eec90a5d633ddbb504d",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    }
+  ],
+  "other_assets": [
+    {
+      "kind": "font",
+      "name": "Playwrite CU",
+      "used_for": "\"mehul kalyani\" neon sign, as a tube along the centre of the letters",
+      "author": "The Playwrite Project Authors (TypeTogether, Veronika Burian, José Scaglione)",
+      "source": "https://github.com/TypeTogether/Playwrite",
+      "licence": "SIL Open Font License 1.1",
+      "licence_url": "https://openfontlicense.org",
+      "status": "known"
+    },
+    {
+      "kind": "font",
+      "name": "Barlow Semi Condensed",
+      "used_for": "3D printing board, as solid letters",
+      "author": "The Barlow Project Authors",
+      "source": "https://github.com/jpt/barlow",
+      "licence": "SIL Open Font License 1.1",
+      "licence_url": "https://openfontlicense.org",
+      "status": "known"
+    },
+    {
+      "kind": "font",
+      "name": "Cedarville Cursive",
+      "used_for": "heading on the thank-you letter, drawn into its picture",
+      "author": "Kimberly Geswein",
+      "source": "https://fonts.google.com/specimen/Cedarville+Cursive",
+      "licence": "SIL Open Font License 1.1",
+      "licence_url": "https://openfontlicense.org",
+      "status": "known"
+    },
+    {
+      "kind": "font",
+      "name": "Inter",
+      "used_for": "text on the car charger, as solid letters (copy shipped with Blender)",
+      "author": "The Inter Project Authors",
+      "source": "https://github.com/rsms/inter",
+      "licence": "SIL Open Font License 1.1",
+      "licence_url": "https://openfontlicense.org",
+      "status": "known"
+    },
+    {
+      "kind": "font",
+      "name": "Abril Fatface, Chakra Petch, Fraunces, Geist, Geist Mono, Literata, Martian Mono, Mona Sans, Space Grotesk, Unbounded, VT323",
+      "used_for": "website text",
+      "author": "their Google Fonts authors",
+      "source": "https://fonts.google.com",
+      "licence": "SIL Open Font License 1.1",
+      "licence_url": "https://openfontlicense.org",
+      "status": "known"
+    },
+    {
+      "kind": "font",
+      "name": "Special Elite",
+      "used_for": "website text",
+      "author": "Astigmatic",
+      "source": "https://fonts.google.com/specimen/Special+Elite",
+      "licence": "Apache License 2.0",
+      "licence_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "status": "known"
+    },
+    {
+      "kind": "font",
+      "name": "Barlow, Figtree",
+      "used_for": "text on the machines' screens",
+      "author": "their Google Fonts authors",
+      "source": "https://fonts.google.com",
+      "licence": "SIL Open Font License 1.1",
+      "licence_url": "https://openfontlicense.org",
+      "status": "known"
+    },
+    {
+      "kind": "icon",
+      "name": "public/icons/discord.svg, github.svg, linkedin.svg",
+      "author": null,
+      "source": null,
+      "licence": null,
+      "licence_url": null,
+      "status": "unknown",
+      "note": "Source not recorded. Each brand also publishes its own logo file and rules; using those settles it."
+    },
+    {
+      "kind": "outline",
+      "name": "Avengers emblem",
+      "used_for": "Avengers_Emblem on the office roof",
+      "author": "Marvel Studios",
+      "source": "https://commons.wikimedia.org/wiki/File:Symbol_from_Marvel%27s_The_Avengers_logo.svg",
+      "licence": "Public domain (as marked on Wikimedia Commons)",
+      "licence_url": null,
+      "status": "known",
+      "note": "The drawing is marked public domain, but the emblem is a Marvel trademark. Its colours follow the Avengers: Endgame (2019) title; the pictures on it are our own, nothing was copied from the film art."
+    },
+    {
+      "kind": "texture",
+      "name": "Tex_PVPanel_*, Tex_Grain*, Tex_Plaster, Tex_Wood, Tex_Paving, Tex_*_Boards, Tex_Printer_Layers, Tex_Avengers_Endgame, Tex_Avengers_Endgame_Metal, Tex_Credits_Letter",
+      "author": "made for this project",
+      "source": null,
+      "licence": null,
+      "licence_url": null,
+      "status": "own work"
+    }
+  ],
+  "brands": {
+    "names": [
+      "Apple",
+      "Avengers (Marvel)",
+      "DJI",
+      "Dolce & Gabbana",
+      "Insta360",
+      "LEGO",
+      "Marshall",
+      "Ray-Ban and Meta",
+      "Razer",
+      "Stand Oil",
+      "Stanley"
+    ],
+    "note": "The model licences cover the 3D work, not these names and logos. Decide separately whether to keep them, soften them or add a \"not affiliated\" line."
+  }
+}

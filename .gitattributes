@@ -27,10 +27,9 @@
 *.stl      filter=lfs diff=lfs merge=lfs -text
 
 # High-bit-depth / layered imagery: HDRIs, bakes, source art.
-# Small 8-bit PNG/JPG textures are deliberately NOT tracked here — the three
-# textures this scene uses are 1 KB-129 KB and belong in git proper, where they
-# stay fetchable without an LFS pull. Add a specific large texture with
-# `git lfs track "assets/textures/<name>"` if one ever warrants it.
+# 8-bit PNG and JPG textures are deliberately not tracked here: they stay in git
+# proper, where they can be fetched without an LFS pull. Add a large one with
+# `git lfs track "assets/textures/<name>"` if it ever warrants it.
 *.exr      filter=lfs diff=lfs merge=lfs -text
 *.hdr      filter=lfs diff=lfs merge=lfs -text
 *.tif      filter=lfs diff=lfs merge=lfs -text
