@@ -9,7 +9,7 @@
 *.blend[0-9]
 *.blend@
 
-# Intermediate copies the migration scripts write for inspection.
+# Scratch copies
 *.tmp.blend
 
 # Crash recovery / autosave
@@ -30,12 +30,12 @@ blendcache_*/
 # ---------------------------------------------------------------------------
 # Generated artifacts
 #
-# exports/ holds the GLB produced by scripts/export/export_glb.py. It is a
-# build output of blend/main-scene.blend, not a source file — committing it
+# exports/ holds the raw GLB written by scripts/export_storefront.py. It is a
+# build output of blend/storefront.blend, not a source file: committing it
 # would leave two artifacts to keep in step instead of one. Regenerate with:
 #
-#   blender --background blend/main-scene.blend \
-#           --python scripts/export/export_glb.py
+#   blender --background blend/storefront.blend \
+#           --python scripts/export_storefront.py
 # ---------------------------------------------------------------------------
 exports/*
 !exports/.gitkeep
