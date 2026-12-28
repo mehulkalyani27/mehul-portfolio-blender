@@ -40,11 +40,13 @@ Custom properties are exported as `userData`.
 |---|---|
 | `role` | What the part is (`screen`, `payment_light`, `fan`, `slot`, …). A part that changes at runtime needs one |
 | `axis` | The three.js axis a moving part turns about or slides along |
-| `travel`, `open_deg`, `close_deg`, `closed_deg`, `press_deg`, `lift_m` | How far it moves |
+| `travel`, `open_deg`, `close_deg`, `closed_deg`, `press_deg`, `swing_deg`, `lift_m`, `slide_down` | How far it moves |
+| `scale_low`, `length` | The coffee: how wide the fill is at the bottom of the cup, and how long the stream is at full size |
 | `spin` | Direction of a propeller, 1 or −1 |
 | `glow_color`, `glow_strength` | Suggested glow. Every `Glow_*` material is dark in the file |
 | `light_type`, `light_color`, `light_strength`, `light_cone_deg`, `light_soft`, `light_size` | On `Lamp_*` and `Marker_*` |
-| `texture_px`, `size_m`, `aspect` | Size of the picture a screen, photo or certificate takes |
+| `texture_px`, `size_m`, `face_m`, `page_m`, `aspect` | Size of the picture, or of the surface it lies on |
+| `product_light` | On `VM_Machine`: how strongly the cabinet lights its products |
 | `target`, `level` | On `Hit_*`: what reacts, and whether from afar (1) or close up (2) |
 | `raycast: false` | Glass that must not catch a tap |
 
@@ -84,18 +86,22 @@ Custom properties are exported as `userData`.
 | `Inverter_Led_Solar/_Grid/_Fault/_Charging` | `Glow_<object>` | Status (`signal`, `state`) | glow; Fault is off by default |
 | `Inverter_Flow` | `Glow_Inverter_Flow` | Ten arrows, UV u runs 0-1 along them | small moving `emissiveMap`, colour, `direction` |
 | `Door_Sign_Swing` > `Door_Sign_Twist` | none | Flip: swing in 54 deg about x, turn 0 to 180 deg about y, swing back | rotation, `state` |
-| `Door_Sign` | `Door_Sign_Front`, `Door_Sign_Back` | OPEN on the front, CLOSED on the back | `map` per face (1024 x 468) |
+| `Door_Sign` | `Door_Sign_Front`, `Door_Sign_Back` | The dark boards behind the tubes | `emissiveMap` per face: the light of the tubes on it |
+| `Door_Sign_Neon_Open`, `_Closed` | `Glow_Door_Open`, `Glow_Door_Closed` | OPEN in green on the front, CLOSED in red on the back, each with its border | glow |
 | `AC_Fan_Blades_1`, `_2` | `Plastic_Grey` | Spin | turn about z |
 | `Name_Tube`, `Name_Halo` | `Glow_Name_Tube`, `Glow_Name_Halo` | Neon name, written on like handwriting | glow, reveal along UV u |
-| `Avengers_Emblem` | `Glow_Avengers_Light` | Roof emblem | glow |
+| `Avengers_Emblem` | `Glow_Avengers_Light` | Roof emblem, its golden lines | glow |
+| `Avengers_Halo` | `Glow_Avengers_Halo` | A sheet inside the emblem that sticks out 3.5 mm all round, violet | glow |
+| `fpv-drone_Neon` | `fpv-drone_Glow_Neon` | Light strips along the drone's plates, arms and motors, UV u runs from the core (0) to the motors (1) | small moving `emissiveMap` with the colours |
 
 Also in use:
 
 - **`Office_Door`** opens for the camera on the way in; it turns about y to `open_deg`.
 - **Printer board:** `Printer_Gantry` moves up and down, `Printer_Head` slides along it, `Printer_Print` is the lettering in one closed piece and is clipped at the nozzle. `Printer_Tube` follows with the shape keys `Head_X` and `Head_Z`, in metres.
-- **FPV drone and deck:** `fpv-drone_Propeller_LF/RF/LB/RB`, `fpv-drone_Glow_Nav`, `fpv-drone_Glow_Status`, `Charging_Deck_Ring`, `_Charge` and `_Battery`. On the battery, the UV map has six cells: five steps and the bolt.
+- **FPV drone and deck:** `fpv-drone_Propeller_LF/RF/LB/RB`, `fpv-drone_Glow_Nav`, `fpv-drone_Glow_Status`, `fpv-drone_Glow_Neon`, `Charging_Deck_Ring`, `_Charge` and `_Battery`. On the battery, the UV map has six cells: five steps and the bolt.
 - **Neon name:** on `Name_Tube`, u runs from 0 to 1 the way a pen writes, the dot of the i last. On `Name_Halo` it runs from left to right.
-- **Tap boxes:** `Hit_Vending`, `Hit_Coffee`, `Hit_Charger`, `Hit_Vending_Pay`, `Hit_Coffee_Pay`.
+- **`Credits_Letter`** on the back wall, below the air conditioning units: the clip opens (`open_deg`), `Credits_Page_Middle` slides down (`slide_down`) and away from the wall (`travel`), then the top and bottom pages unfold (`unfold_order`, `closed_deg` to `open_deg`). The website writes the credits on `Credits_Inside` and "Thank you" on `Credits_Front`, both plain paper here. The bottom page swings between the sheet and the wall, so `travel` can't be less than its height.
+- **Tap boxes:** `Hit_Vending`, `Hit_Coffee`, `Hit_Charger`, `Hit_Vending_Pay`, `Hit_Coffee_Pay`, `Hit_Credits`, and `Hit_AC_1` and `Hit_AC_2`: a tap on a unit in front of the letter isn't one on the letter.
 - **Walls the camera and hidden rooms are measured from:** `Shop_Walls`, `Office_Walls`, `VM_Machine`.
 
 ## Prepared, not used by the website yet
@@ -119,9 +125,8 @@ Named, separate and ready, so don't join or delete them.
 | `macbook_Lid`, `airpods-pro_Lid_Pivot`, `airpods-pro_Earbuds_Pivot`, `stanley_Lid` | product materials | Open and close | turn about x (`close_deg`, `open_deg`); lift by `lift_m` along y |
 | `mouse_Wheel`, `mouse_Button_Left/_Right`, `keyboard_Keys` | product materials | Small reactions | turn about x (`press_deg`) |
 
-- **`Credits_Letter`** on the back wall: the clip opens (`open_deg`), `Credits_Page_Middle` slides down (`slide_down`) and away from the wall (`travel`), then the top and bottom pages unfold (`unfold_order`, `closed_deg` to `open_deg`).
 - **Drone navigation:** `fpv-drone_Camera_View` (the lens; `hide_model` means hide the drone while looking through it), `Charging_Deck_Landing_Point`, `Charging_Deck_Takeoff_Point`, `Hit_Drone`.
-- **Tap boxes:** `Hit_AC_1`, `Hit_AC_2`, `Hit_Avengers`, `Hit_Credits`, `Hit_Desk`, `Hit_Door_Sign`, `Hit_Inverter`, `Hit_Monitor`, `Hit_Name_Sign`, `Hit_Office_Door`, `Hit_Printer`.
+- **Tap boxes:** `Hit_Avengers`, `Hit_Charger_Pay`, `Hit_Desk`, `Hit_Door_Sign`, `Hit_Inverter`, `Hit_Monitor`, `Hit_Name_Sign`, `Hit_Office_Door`, `Hit_Printer`.
 - **`Shop_Door`** opens outwards only: inwards, its rounded corner hits the frame.
 
 ## Decided for this scene

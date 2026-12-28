@@ -736,7 +736,8 @@
       ],
       "glow_materials": [
         "fpv-drone_Glow_Nav",
-        "fpv-drone_Glow_Status"
+        "fpv-drone_Glow_Status",
+        "fpv-drone_Glow_Neon"
       ],
       "limits": {
         "texture_px": 1024,
@@ -880,7 +881,7 @@
     },
     {
       "kind": "texture",
-      "name": "Tex_PVPanel_*, Tex_Grain*, Tex_Plaster, Tex_Wood, Tex_Paving, Tex_*_Boards, Tex_Printer_Layers, Tex_Avengers_Endgame, Tex_Avengers_Endgame_Metal, Tex_Credits_Letter",
+      "name": "Tex_PVPanel_*, Tex_Grain*, Tex_Plaster, Tex_Wood, Tex_Paving, Tex_*_Boards, Tex_Printer_Layers, Tex_Avengers_Endgame, Tex_Avengers_Endgame_Metal",
       "author": "made for this project",
       "source": null,
       "licence": null,
