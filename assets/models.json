@@ -790,30 +790,10 @@
   "other_assets": [
     {
       "kind": "font",
-      "name": "Playwrite CU",
-      "used_for": "\"mehul kalyani\" neon sign, as a tube along the centre of the letters",
-      "author": "The Playwrite Project Authors (TypeTogether, Veronika Burian, José Scaglione)",
-      "source": "https://github.com/TypeTogether/Playwrite",
-      "licence": "SIL Open Font License 1.1",
-      "licence_url": "https://openfontlicense.org",
-      "status": "known"
-    },
-    {
-      "kind": "font",
       "name": "Barlow Semi Condensed",
       "used_for": "3D printing board, as solid letters",
       "author": "The Barlow Project Authors",
       "source": "https://github.com/jpt/barlow",
-      "licence": "SIL Open Font License 1.1",
-      "licence_url": "https://openfontlicense.org",
-      "status": "known"
-    },
-    {
-      "kind": "font",
-      "name": "Cedarville Cursive",
-      "used_for": "heading on the thank-you letter, drawn into its picture",
-      "author": "Kimberly Geswein",
-      "source": "https://fonts.google.com/specimen/Cedarville+Cursive",
       "licence": "SIL Open Font License 1.1",
       "licence_url": "https://openfontlicense.org",
       "status": "known"
@@ -850,7 +830,7 @@
     },
     {
       "kind": "font",
-      "name": "Barlow, Figtree",
+      "name": "Barlow",
       "used_for": "text on the machines' screens",
       "author": "their Google Fonts authors",
       "source": "https://fonts.google.com",
@@ -881,12 +861,22 @@
     },
     {
       "kind": "texture",
-      "name": "Tex_PVPanel_*, Tex_Grain*, Tex_Plaster, Tex_Wood, Tex_Paving, Tex_*_Boards, Tex_Printer_Layers, Tex_Avengers_Endgame, Tex_Avengers_Endgame_Metal",
+      "name": "Tex_PVPanel_*, Tex_Grain*, Tex_Plaster, Tex_Wood, Tex_Paving, Tex_*_Boards, Tex_Printer_Layers, Tex_Avengers_Endgame, Tex_Avengers_Endgame_Metal, Office_Corner_Colours, Office_Corner_Shade",
       "author": "made for this project",
       "source": null,
       "licence": null,
       "licence_url": null,
       "status": "own work"
+    },
+    {
+      "kind": "picture",
+      "name": "Office_Corner_Posters, Certificate_Image_1, Certificate_Image_4",
+      "used_for": "the four posters in the office",
+      "author": "supplied by the owner",
+      "source": null,
+      "licence": null,
+      "licence_url": null,
+      "status": "owner's own"
     }
   ],
   "brands": {

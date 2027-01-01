@@ -40,12 +40,12 @@ Custom properties are exported as `userData`.
 |---|---|
 | `role` | What the part is (`screen`, `payment_light`, `fan`, `slot`, …). A part that changes at runtime needs one |
 | `axis` | The three.js axis a moving part turns about or slides along |
-| `travel`, `open_deg`, `close_deg`, `closed_deg`, `press_deg`, `swing_deg`, `lift_m`, `slide_down` | How far it moves |
+| `travel`, `open_deg`, `close_deg`, `closed_deg`, `press_deg`, `swing_deg`, `lift_m`, `rise` | How far it moves |
 | `scale_low`, `length` | The coffee: how wide the fill is at the bottom of the cup, and how long the stream is at full size |
 | `spin` | Direction of a propeller, 1 or −1 |
 | `glow_color`, `glow_strength` | Suggested glow. Every `Glow_*` material is dark in the file |
 | `light_type`, `light_color`, `light_strength`, `light_cone_deg`, `light_soft`, `light_size` | On `Lamp_*` and `Marker_*` |
-| `texture_px`, `size_m`, `face_m`, `page_m`, `aspect` | Size of the picture, or of the surface it lies on |
+| `texture_px`, `size_m`, `face_m`, `page_m`, `wide_m`, `high_m`, `front_m`, `length_m`, `aspect` | Size of the picture, or of the surface it lies on |
 | `product_light` | On `VM_Machine`: how strongly the cabinet lights its products |
 | `target`, `level` | On `Hit_*`: what reacts, and whether from afar (1) or close up (2) |
 | `raycast: false` | Glass that must not catch a tap |
@@ -70,7 +70,8 @@ Custom properties are exported as `userData`.
 |---|---|---|---|
 | `Coffee_Display` | `Glow_Coffee_Display` | Coffee menu | `emissiveMap` (canvas 924 x 1024), brightness, power |
 | `Charger_Display` | `Glow_Charger_Display` | Charging screen | canvas 792 x 1024, brightness, power |
-| `Monitor_Screen` | `Glow_Monitor_Screen` | Desktop or video | canvas 2048 x 860, brightness, power |
+| `Monitor_Screen` | `Glow_Monitor_Screen` | Desktop with the website's first screen | canvas, 1024 to 4096 across |
+| `macbook_Screen` | `macbook_Glow_Screen` | Code editor with agents at work | canvas, 1024 to 3072 across |
 | `VM_Touchscreen` | `Glow_VM_Touchscreen` | Product choice and payment | canvas 872 x 1536, brightness, power |
 | `Inverter_Display` | `Glow_Inverter_Display` | Solar, use and status figures | canvas 1024 x 632, brightness, power |
 | `Coffee_/Charger_/Inverter_Display_Icon` | `Glow_*_Display_Icon` | Resting symbol | `visible = false` once the screen has content |
@@ -89,7 +90,7 @@ Custom properties are exported as `userData`.
 | `Door_Sign` | `Door_Sign_Front`, `Door_Sign_Back` | The dark boards behind the tubes | `emissiveMap` per face: the light of the tubes on it |
 | `Door_Sign_Neon_Open`, `_Closed` | `Glow_Door_Open`, `Glow_Door_Closed` | OPEN in green on the front, CLOSED in red on the back, each with its border | glow |
 | `AC_Fan_Blades_1`, `_2` | `Plastic_Grey` | Spin | turn about z |
-| `Name_Tube`, `Name_Halo` | `Glow_Name_Tube`, `Glow_Name_Halo` | Neon name, written on like handwriting | glow, reveal along UV u |
+| `MK_Lamp_Lens` | `Glow_MK_Lamp_Lens` | The lens of the MK lamp, from which the name is projected | glow; the beam and the name themselves are made by the website |
 | `Avengers_Emblem` | `Glow_Avengers_Light` | Roof emblem, its golden lines | glow |
 | `Avengers_Halo` | `Glow_Avengers_Halo` | A sheet inside the emblem that sticks out 3.5 mm all round, violet | glow |
 | `fpv-drone_Neon` | `fpv-drone_Glow_Neon` | Light strips along the drone's plates, arms and motors, UV u runs from the core (0) to the motors (1) | small moving `emissiveMap` with the colours |
@@ -97,11 +98,14 @@ Custom properties are exported as `userData`.
 Also in use:
 
 - **`Office_Door`** opens for the camera on the way in; it turns about y to `open_deg`.
+- **Standing desk:** `Desk_Lift` with everything on it goes up within `travel`, `Desk_Leg_Mid` half as far (`share`), and `Desk_Power_Cable` stretches in y. A tap on `Desk_Button_Up` or `_Down` moves it, and `Desk_Control_Display` shows its height.
+- **Office corner** (collection `Office_Corner`): two `Timber` shelves with plants, books, shoe boxes and a remote control car. `Glow_Office_Shelf_Light` shines under the upper one. `Office_Clock` is an empty on the wall; the website draws the digits there, `high_m` tall.
+- **Four posters,** each opened with a tap: `Office_Corner_Poster_1` and `_2` in the corner share one picture (`Office_Corner_Posters`), and two lie in certificate frames, on `Certificate_Sheet_1` and `_4`. The website finds them by material.
 - **Printer board:** `Printer_Gantry` moves up and down, `Printer_Head` slides along it, `Printer_Print` is the lettering in one closed piece and is clipped at the nozzle. `Printer_Tube` follows with the shape keys `Head_X` and `Head_Z`, in metres.
 - **FPV drone and deck:** `fpv-drone_Propeller_LF/RF/LB/RB`, `fpv-drone_Glow_Nav`, `fpv-drone_Glow_Status`, `fpv-drone_Glow_Neon`, `Charging_Deck_Ring`, `_Charge` and `_Battery`. On the battery, the UV map has six cells: five steps and the bolt.
-- **Neon name:** on `Name_Tube`, u runs from 0 to 1 the way a pen writes, the dot of the i last. On `Name_Halo` it runs from left to right.
-- **`Credits_Letter`** on the back wall, below the air conditioning units: the clip opens (`open_deg`), `Credits_Page_Middle` slides down (`slide_down`) and away from the wall (`travel`), then the top and bottom pages unfold (`unfold_order`, `closed_deg` to `open_deg`). The website writes the credits on `Credits_Inside` and "Thank you" on `Credits_Front`, both plain paper here. The bottom page swings between the sheet and the wall, so `travel` can't be less than its height.
-- **Tap boxes:** `Hit_Vending`, `Hit_Coffee`, `Hit_Charger`, `Hit_Vending_Pay`, `Hit_Coffee_Pay`, `Hit_Credits`, and `Hit_AC_1` and `Hit_AC_2`: a tap on a unit in front of the letter isn't one on the letter.
+- **`MK_Lamp`** on the front left paving: a block that reads M from the front and K from the side, with a projection port on top. `Lamp_Hologram_Name_1`-`4` and `Lamp_Hologram_Lens` are where the hologram's light falls from.
+- **`Credits_Letter`** on the back wall, above the air conditioning units: an envelope with an A4 sheet folded in three, at the scale of the units. `Credits_Flap` with its seal turns up, `Credits_Page_Middle` rises out of the envelope (`rise`) and comes forward (`travel`), then the top and bottom pages unfold (`closed_deg` to `open_deg`). The website bends the paper over `length_m`, writes the credits on `Credits_Inside` and "Thank you" on `Credits_Front`, both plain paper here. The envelope stands more than 3 cm off the wall, or the website takes it for the shop's inside and hides it from behind.
+- **Tap boxes:** `Hit_Vending`, `Hit_Coffee`, `Hit_Charger`, `Hit_Vending_Pay`, `Hit_Coffee_Pay`, `Hit_Credits`, `Hit_MK_Lamp`, and `Hit_AC_1` and `Hit_AC_2`: a tap on a unit in front of the letter isn't one on the letter.
 - **Walls the camera and hidden rooms are measured from:** `Shop_Walls`, `Office_Walls`, `VM_Machine`.
 
 ## Prepared, not used by the website yet
@@ -110,14 +114,11 @@ Named, separate and ready, so don't join or delete them.
 
 | Object | Material | Behaviour | Three.js controls |
 |---|---|---|---|
-| `macbook_Screen` | `macbook_Glow_Screen` | Laptop content | map, brightness |
 | `VM_Stock_1`-`6` | `VM_Packaging` (shared, vertex colours) | Spare boxes behind product 1-6 | `visible` when sold out |
 | `Photo_1`-`6` > `Photo_Picture_1`-`6` | `Photo_Picture_1`-`6` | Personal photos, tap to view | `map` (UV 0-1, see `texture_px`), position and scale of `Photo_n` |
-| `Certificate_1`-`4` > `Certificate_Sheet_1`-`4` | `Certificate_Sheet_1`-`4` | Certificates, tap to view | `map`, position and scale |
+| `Certificate_2`, `_3` > `Certificate_Sheet_2`, `_3` | `Certificate_Sheet_2`, `_3` | Certificates, tap to view | `map`, position and scale |
 | `Shop_Door`, `Cupboard_Door_Left/Right` | `Shop_Door_*` parts; `Cabinet_Blue_Grey` | Open and close | turn about y to `open_deg` |
 | `Storage_Drawer_1`, `_2` | `Cabinet_Blue_Grey` | Pull out | slide along z within `travel` |
-| `Desk_Lift`, `Desk_Leg_Mid`, `Desk_Power_Cable`, `Desk_Button_Up/_Down` | `Metal_Graphite`, `Rubber_Black`, `Metal_Space_Grey` | Standing desk; everything on it rides along | height within `travel`; the middle leg moves half as far (`share`); the cable stretches in y |
-| `Desk_Control_Display` | `Glow_Desk_Control_Display` | Desk height | canvas 120 x 40 |
 | `Chair_Swivel` > `Chair_Recline` | none (parents) | Turn, raise, lean back | turn about y; height within `travel`; lean about x to `recline_deg` |
 | `Solar_Cells` | `Solar_Cell` | Highlight when the panels are chosen | colour |
 | `Brand_Logo`, `Brand_Logo_Halo` | `Brand_*` | ShowBytes logo behind the door | glow |
@@ -126,11 +127,11 @@ Named, separate and ready, so don't join or delete them.
 | `mouse_Wheel`, `mouse_Button_Left/_Right`, `keyboard_Keys` | product materials | Small reactions | turn about x (`press_deg`) |
 
 - **Drone navigation:** `fpv-drone_Camera_View` (the lens; `hide_model` means hide the drone while looking through it), `Charging_Deck_Landing_Point`, `Charging_Deck_Takeoff_Point`, `Hit_Drone`.
-- **Tap boxes:** `Hit_Avengers`, `Hit_Charger_Pay`, `Hit_Desk`, `Hit_Door_Sign`, `Hit_Inverter`, `Hit_Monitor`, `Hit_Name_Sign`, `Hit_Office_Door`, `Hit_Printer`.
+- **Tap boxes:** `Hit_Avengers`, `Hit_Charger_Pay`, `Hit_Desk`, `Hit_Door_Sign`, `Hit_Inverter`, `Hit_Monitor`, `Hit_Printer`.
 - **`Shop_Door`** opens outwards only: inwards, its rounded corner hits the frame.
 
 ## Decided for this scene
 
 - The shop behind the door stays empty: floor, plain walls, ceiling, and the wooden wall with the ShowBytes logo.
-- The name sign stays the strongest light. Orange belongs to the printer board only.
+- No name is written on the storefront: the MK lamp projects it, in warm amber. Orange belongs to the printer board only.
 - No MK branding on the drone or its deck.

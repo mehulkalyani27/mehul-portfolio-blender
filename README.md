@@ -28,7 +28,7 @@ Open `blend/storefront.blend` in **Blender 5.2 or newer**. Textures are packed i
 | `assets/models/<slug>.glb` | Downloaded models, untouched |
 | `assets/models.json` | One entry per model: credit, licence, moving parts, limits for the website |
 | `assets/textures/` | Source pictures of the master, `products/` for those of downloaded models |
-| `assets/renders/kiosk/` | Pictures of products and drinks for the machines' screens |
+| `assets/renders/kiosk/` | Pictures of the products for the vending machine's screen |
 | `scripts/` | Check and export |
 | `exports/` | Build output, not in git |
 | `previous-revision/` | The models the previous website served |

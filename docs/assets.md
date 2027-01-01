@@ -31,7 +31,7 @@ To show a product twice, duplicate `Product_<slug>` as linked (Alt+D) and name i
 |---|---|---|
 | 1. Check | `scripts/audit_materials.py` in Blender | Fails on materials glTF can't store |
 | 2. Export | `scripts/export_storefront.py` in Blender | `exports/storefront.glb`, raw |
-| 3. Optimise | `npm run build:storefront` in the website | `public/models/storefront.glb`, about 9.6 MB, and `data/credits.json` |
+| 3. Optimise | `npm run build:storefront` in the website | `public/models/storefront.glb`, about 10.7 MB, and `data/credits.json` |
 | 4. Light | `npm run build:light` in the website | `public/light/storefront.bin` |
 | 5. Test | `npm run check` in the website | Camera clearance, taps, hidden rooms |
 
@@ -41,7 +41,7 @@ Step 3 merges still parts by material, simplifies and compresses the geometry, s
 
 The same master gives the same model, byte for byte. Checked on 27 December 2026 with Blender 5.3.1.
 
-**Pictures on the machines' screens:** render to `assets/renders/kiosk/` with a transparent background (`product-01`–`06` in slot order, `drink-<name>`), then run `npm run build:kiosk-pictures` in the website.
+**Pictures on the vending machine's screen:** they are in `assets/renders/kiosk/`. `product-01`–`06` in slot order, evenly lit like in a catalogue, with a soft shadow and a transparent background. The coffee machine's drinks are drawn by the website, not rendered. Then run `npm run build:kiosk-pictures` in the website.
 
 ## Licences
 
