@@ -101,6 +101,7 @@ Also in use:
 - **Standing desk:** `Desk_Lift` with everything on it goes up within `travel`, `Desk_Leg_Mid` half as far (`share`), and `Desk_Power_Cable` stretches in y. A tap on `Desk_Button_Up` or `_Down` moves it, and `Desk_Control_Display` shows its height.
 - **Office corner** (collection `Office_Corner`): two `Timber` shelves with plants, books, shoe boxes and a remote control car. `Glow_Office_Shelf_Light` shines under the upper one. `Office_Clock` is an empty on the wall; the website draws the digits there, `high_m` tall.
 - **Four posters,** each opened with a tap: `Office_Corner_Poster_1` and `_2` in the corner share one picture (`Office_Corner_Posters`), and two lie in certificate frames, on `Certificate_Sheet_1` and `_4`. The website finds them by material.
+- **Two certificates** lie on `Certificate_Sheet_2`, top right, and `_3`, bottom left, and open with a tap as the posters do. A picture for a frame is 2048 x 1456 pixels and named `Certificate_Image_<number>`.
 - **Printer board:** `Printer_Gantry` moves up and down, `Printer_Head` slides along it, `Printer_Print` is the lettering in one closed piece and is clipped at the nozzle. `Printer_Tube` follows with the shape keys `Head_X` and `Head_Z`, in metres.
 - **FPV drone and deck:** `fpv-drone_Propeller_LF/RF/LB/RB`, `fpv-drone_Glow_Nav`, `fpv-drone_Glow_Status`, `fpv-drone_Glow_Neon`, `Charging_Deck_Ring`, `_Charge` and `_Battery`. On the battery, the UV map has six cells: five steps and the bolt.
 - **`MK_Lamp`** on the front left paving: a block that reads M from the front and K from the side, with a projection port on top. `Lamp_Hologram_Name_1`-`4` and `Lamp_Hologram_Lens` are where the hologram's light falls from.
@@ -116,7 +117,6 @@ Named, separate and ready, so don't join or delete them.
 |---|---|---|---|
 | `VM_Stock_1`-`6` | `VM_Packaging` (shared, vertex colours) | Spare boxes behind product 1-6 | `visible` when sold out |
 | `Photo_1`-`6` > `Photo_Picture_1`-`6` | `Photo_Picture_1`-`6` | Personal photos, tap to view | `map` (UV 0-1, see `texture_px`), position and scale of `Photo_n` |
-| `Certificate_2`, `_3` > `Certificate_Sheet_2`, `_3` | `Certificate_Sheet_2`, `_3` | Certificates, tap to view | `map`, position and scale |
 | `Shop_Door`, `Cupboard_Door_Left/Right` | `Shop_Door_*` parts; `Cabinet_Blue_Grey` | Open and close | turn about y to `open_deg` |
 | `Storage_Drawer_1`, `_2` | `Cabinet_Blue_Grey` | Pull out | slide along z within `travel` |
 | `Chair_Swivel` > `Chair_Recline` | none (parents) | Turn, raise, lean back | turn about y; height within `travel`; lean about x to `recline_deg` |

@@ -877,6 +877,17 @@
       "licence": null,
       "licence_url": null,
       "status": "owner's own"
+    },
+    {
+      "kind": "picture",
+      "name": "Certificate_Image_2, Certificate_Image_3",
+      "used_for": "the owner's certificates in the office, \"AI Engineer Core Track\" and \"AI Engineer Agentic Track\"",
+      "author": "Udemy, issued to the owner on 15 September and 22 October 2026",
+      "source": null,
+      "licence": null,
+      "licence_url": null,
+      "status": "owner's own certificates",
+      "note": "Shown as issued, with Udemy's logo on it."
     }
   ],
   "brands": {
