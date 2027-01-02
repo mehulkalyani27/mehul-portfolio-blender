@@ -1,6 +1,6 @@
 # Scene conventions
 
-How `blend/storefront.blend` is organised, and which names the website relies on. This is the only place where they are written down.
+How `blend/store.blend` is organised, and which names the website relies on. This is the only place where they are written down.
 
 ## Units and directions
 

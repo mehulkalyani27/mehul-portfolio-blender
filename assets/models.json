@@ -1,5 +1,5 @@
 {
-  "about": "Credits and facts for everything made by others, one entry per model. The website's build reads it: moving_parts and limits steer the export, and attribution becomes the site's credits. Positions, rotations and scales live only in blend/storefront.blend, on the Product_<slug> objects. Publish nothing whose status is \"unknown\" or \"not allowed in public\".",
+  "about": "Credits and facts for everything made by others, one entry per model. The website's build reads it: moving_parts and limits steer the export, and attribution becomes the site's credits. Positions, rotations and scales live only in blend/store.blend, on the Product_<slug> objects. Publish nothing whose status is \"unknown\" or \"not allowed in public\".",
   "checked_on": "2026-12-27",
   "how_checked": "Titles, authors, links and licences of the models were compared with each Sketchfab page. \"changes\" was measured against the original download. CC BY 4.0 asks for the title, the author, both links and a note that the model was changed.",
   "models": [
@@ -768,20 +768,6 @@
         "author": "The Castle Studio",
         "author_url": "https://sketchfab.com/TheCastleStudio",
         "source": "https://sketchfab.com/3d-models/new-age-wireless-powerbank-e14ddfaf4a9348f7bfb15f415023f9c1",
-        "licence": "CC BY 4.0",
-        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
-      }
-    },
-    {
-      "slug": "flower-vase",
-      "source_file": "previous-revision/props/flower-vase.glb",
-      "reason": "Stood in the shop window of the previous website.",
-      "attribution": {
-        "status": "credit needed when published",
-        "title": "Flower vase",
-        "author": "samene",
-        "author_url": "https://sketchfab.com/samene",
-        "source": "https://sketchfab.com/3d-models/flower-vase-69643553cb794eec90a5d633ddbb504d",
         "licence": "CC BY 4.0",
         "licence_url": "https://creativecommons.org/licenses/by/4.0/"
       }
