@@ -1,6 +1,6 @@
-"""Exports all of blend/storefront.blend as one raw GLB, for the website's `scripts/build-storefront.mjs`.
+"""Exports all of blend/store.blend as one raw GLB, for the website's `scripts/build-storefront.mjs`.
 
-    blender --background blend/storefront.blend --python scripts/export_storefront.py [-- --out exports/storefront.glb]
+    blender --background blend/store.blend --python scripts/export_storefront.py [-- --out exports/storefront.glb]
 
 The master is never saved. Lights are exported only so that every `Lamp_*` keeps its direction; the website's
 build removes the light itself. Tap boxes are hidden in the master, so they are shown here to be included.
@@ -26,7 +26,7 @@ def main() -> None:
         raise SystemExit("Run this with --background: it changes what is visible.")
     layers = bpy.context.view_layer.layer_collection.children
     if "Storefront" not in layers:
-        raise SystemExit("There is no Storefront collection. Is this blend/storefront.blend?")
+        raise SystemExit("There is no Storefront collection. Is this blend/store.blend?")
     layers["Stage"].exclude = True
     taps = layers["Storefront"].children["Interaction_Targets"]
     taps.hide_viewport = taps.collection.hide_viewport = False

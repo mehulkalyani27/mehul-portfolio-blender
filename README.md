@@ -17,21 +17,20 @@ git clone https://github.com/mehulkalyani27/mehul-portfolio-blender.git
 cd mehul-portfolio-blender && git lfs pull
 ```
 
-Open `blend/storefront.blend` in **Blender 5.2 or newer**. Textures are packed inside it, so nothing else is needed.
+Open `blend/store.blend` in **Blender 5.2 or newer**. Textures are packed inside it, so nothing else is needed.
 
 ## Layout
 
 | Path | Contents |
 |---|---|
-| `blend/storefront.blend` | **The master.** The only file to edit |
-| `blend/main-scene.blend` | The scene of the previous website. Kept, not used |
+| `blend/store.blend` | **The master.** The only file to edit |
+| `blend/store-v1.blend` | The scene of the previous website. Kept, not used |
 | `assets/models/<slug>.glb` | Downloaded models, untouched |
 | `assets/models.json` | One entry per model: credit, licence, moving parts, limits for the website |
 | `assets/textures/` | Source pictures of the master, `products/` for those of downloaded models |
-| `assets/renders/kiosk/` | Pictures of products and drinks for the machines' screens |
+| `assets/renders/kiosk/` | Pictures of the products for the vending machine's screen |
 | `scripts/` | Check and export |
 | `exports/` | Build output, not in git |
-| `previous-revision/` | The models the previous website served |
 | `docs/` | [Scene conventions](docs/scene-conventions.md) · [Assets: adding, exporting, licences](docs/assets.md) |
 
 ## From Blender to the website
@@ -40,8 +39,8 @@ Open `blend/storefront.blend` in **Blender 5.2 or newer**. Textures are packed i
 BLENDER=/Applications/Blender.app/Contents/MacOS/Blender
 
 # here: check the materials, then export
-$BLENDER --background blend/storefront.blend --python scripts/audit_materials.py
-$BLENDER --background blend/storefront.blend --python scripts/export_storefront.py
+$BLENDER --background blend/store.blend --python scripts/audit_materials.py
+$BLENDER --background blend/store.blend --python scripts/export_storefront.py
 
 # in ../mehul-portfolio-frontend: optimise, work out the light, test
 npm run build:storefront

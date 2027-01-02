@@ -4,8 +4,8 @@ Read `README.md` first, then `docs/scene-conventions.md` before touching the sce
 
 ## Rules
 
-- **`blend/storefront.blend` is the only master, edited in place.** No variant files, no copies, no script that rebuilds it: it holds work done by hand.
-- **Never touch** `blend/main-scene.blend`, `previous-revision/` or the originals in `assets/models/`, unless asked.
+- **`blend/store.blend` is the only master, edited in place.** No variant files, no copies, no script that rebuilds it: it holds work done by hand.
+- **Never touch** `blend/store-v1.blend` or the originals in `assets/models/`, unless asked.
 - **Try a change on a scratch copy first**, outside the repository. Before saving the master, check in the open Blender that nothing unsaved is lost, and afterwards that nothing else changed.
 - **Names are a contract.** The website finds parts by object name, material name or `role`. Renaming, splitting or joining one breaks it. Search the website for the name first.
 - Make the smallest change that does the job. Measure in the scene instead of guessing sizes and positions.

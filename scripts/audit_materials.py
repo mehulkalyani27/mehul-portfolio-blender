@@ -1,6 +1,6 @@
-"""blend/storefront.blend — check every material survives a glTF export.
+"""blend/store.blend — check every material survives a glTF export.
 
-    blender --background blend/storefront.blend \
+    blender --background blend/store.blend \
             --python scripts/audit_materials.py
 
 Read-only. It never edits the scene; it reports and sets an exit code, so it

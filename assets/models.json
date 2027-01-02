@@ -1,5 +1,5 @@
 {
-  "about": "Credits and facts for everything made by others, one entry per model. The website's build reads it: moving_parts and limits steer the export, and attribution becomes the site's credits. Positions, rotations and scales live only in blend/storefront.blend, on the Product_<slug> objects. Publish nothing whose status is \"unknown\" or \"not allowed in public\".",
+  "about": "Credits and facts for everything made by others, one entry per model. The website's build reads it: moving_parts and limits steer the export, and attribution becomes the site's credits. Positions, rotations and scales live only in blend/store.blend, on the Product_<slug> objects. Publish nothing whose status is \"unknown\" or \"not allowed in public\".",
   "checked_on": "2026-12-27",
   "how_checked": "Titles, authors, links and licences of the models were compared with each Sketchfab page. \"changes\" was measured against the original download. CC BY 4.0 asks for the title, the author, both links and a note that the model was changed.",
   "models": [
@@ -771,49 +771,15 @@
         "licence": "CC BY 4.0",
         "licence_url": "https://creativecommons.org/licenses/by/4.0/"
       }
-    },
-    {
-      "slug": "flower-vase",
-      "source_file": "previous-revision/props/flower-vase.glb",
-      "reason": "Stood in the shop window of the previous website.",
-      "attribution": {
-        "status": "credit needed when published",
-        "title": "Flower vase",
-        "author": "samene",
-        "author_url": "https://sketchfab.com/samene",
-        "source": "https://sketchfab.com/3d-models/flower-vase-69643553cb794eec90a5d633ddbb504d",
-        "licence": "CC BY 4.0",
-        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
-      }
     }
   ],
   "other_assets": [
-    {
-      "kind": "font",
-      "name": "Playwrite CU",
-      "used_for": "\"mehul kalyani\" neon sign, as a tube along the centre of the letters",
-      "author": "The Playwrite Project Authors (TypeTogether, Veronika Burian, José Scaglione)",
-      "source": "https://github.com/TypeTogether/Playwrite",
-      "licence": "SIL Open Font License 1.1",
-      "licence_url": "https://openfontlicense.org",
-      "status": "known"
-    },
     {
       "kind": "font",
       "name": "Barlow Semi Condensed",
       "used_for": "3D printing board, as solid letters",
       "author": "The Barlow Project Authors",
       "source": "https://github.com/jpt/barlow",
-      "licence": "SIL Open Font License 1.1",
-      "licence_url": "https://openfontlicense.org",
-      "status": "known"
-    },
-    {
-      "kind": "font",
-      "name": "Cedarville Cursive",
-      "used_for": "heading on the thank-you letter, drawn into its picture",
-      "author": "Kimberly Geswein",
-      "source": "https://fonts.google.com/specimen/Cedarville+Cursive",
       "licence": "SIL Open Font License 1.1",
       "licence_url": "https://openfontlicense.org",
       "status": "known"
@@ -850,7 +816,7 @@
     },
     {
       "kind": "font",
-      "name": "Barlow, Figtree",
+      "name": "Barlow",
       "used_for": "text on the machines' screens",
       "author": "their Google Fonts authors",
       "source": "https://fonts.google.com",
@@ -881,12 +847,33 @@
     },
     {
       "kind": "texture",
-      "name": "Tex_PVPanel_*, Tex_Grain*, Tex_Plaster, Tex_Wood, Tex_Paving, Tex_*_Boards, Tex_Printer_Layers, Tex_Avengers_Endgame, Tex_Avengers_Endgame_Metal",
+      "name": "Tex_PVPanel_*, Tex_Grain*, Tex_Plaster, Tex_Wood, Tex_Paving, Tex_*_Boards, Tex_Printer_Layers, Tex_Avengers_Endgame, Tex_Avengers_Endgame_Metal, Office_Corner_Colours, Office_Corner_Shade",
       "author": "made for this project",
       "source": null,
       "licence": null,
       "licence_url": null,
       "status": "own work"
+    },
+    {
+      "kind": "picture",
+      "name": "Office_Corner_Posters, Certificate_Image_1, Certificate_Image_4",
+      "used_for": "the four posters in the office",
+      "author": "supplied by the owner",
+      "source": null,
+      "licence": null,
+      "licence_url": null,
+      "status": "owner's own"
+    },
+    {
+      "kind": "picture",
+      "name": "Certificate_Image_2, Certificate_Image_3",
+      "used_for": "the owner's certificates in the office, \"AI Engineer Core Track\" and \"AI Engineer Agentic Track\"",
+      "author": "Udemy, issued to the owner on 15 September and 22 October 2026",
+      "source": null,
+      "licence": null,
+      "licence_url": null,
+      "status": "owner's own certificates",
+      "note": "Shown as issued, with Udemy's logo on it."
     }
   ],
   "brands": {
